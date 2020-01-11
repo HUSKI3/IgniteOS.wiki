@@ -2,6 +2,13 @@
 
 ***
 > For installation you will need a USB with at least 1GB
+## Flashing your USB
+Use [etcher](https://www.balena.io/etcher/) on your other computer, or use the Chromebook recovery utility,
+# Using Chromebook Recovery Utility:
+1. Download the Utility [here](https://chrome.google.com/webstore/detail/chromebook-recovery-utili/jndclpdbaamdhonoechobihbbiimdgai?hl=en) and download the latest FireOS iso from [here](https://drive.google.com/open?id=1ZXVdoGxrHDuu7jV927ATO1R5sJAsHfly)
+2. Open the utility and click on the gear icon next to the x, and select `use local image`
+3. Go to your download folder and select the downloaded iso and click next.
+4. Wait a few seconds and the image will be flashed.
 
 ## Preparing your chromebook
 1. Enable Developer mode
@@ -12,6 +19,5 @@
 4. Now type in `sudo enable_dev_usb_boot`
 5. You are done!
 6. Reboot your chromebook, insert your usb and press `ctrl + L`
+7. The chromebook will boot into FireOS!
 
-## Method 1
-**This method only requires a chromebook and a USB**
