@@ -1,4 +1,4 @@
-### Installation
+### Chromebook Installation
 
 ***
 > For installation you will need a USB with at least 1GB
