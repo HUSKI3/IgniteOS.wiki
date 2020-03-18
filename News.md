@@ -1,4 +1,13 @@
-# News Update 1!
+# Weekly News Update 2! So, is openbox STILL in the works?
+
+Hello everyone! IgniteOS is in the works once again! And with this great event come new features such as:
+* Actually implementing openbox
+* Adding Spark to the built-in collection
+* Increasing overall usability of the system!
+
+Thank you to everyone who has been patient and helps us in this long journey!
+
+# Weekly News Update 1!
 
 Hello everyone! IgniteOS had a small pause in its development, the development is being resumed with new things being added! 
 
