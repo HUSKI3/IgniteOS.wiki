@@ -1,3 +1,8 @@
+# News Update! So, is openbox STILL in the works?
+
+Hello everyone! IgniteOS is in the works once again (yes it is taking a while)!
+Spark has been abandoned as a project in the meanwhile, if you want to use a package manager you will have to install it or build it from source.
+
 # Weekly News Update 2! So, is openbox STILL in the works?
 
 Hello everyone! IgniteOS is in the works once again! And with this great event come new features such as:
